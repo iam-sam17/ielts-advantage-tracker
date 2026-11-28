@@ -176,6 +176,17 @@ const VAULT_DATA = {
   ],
   "videos": [
     {
+      "id": "mncU7uKgr9g",
+      "title": "IELTS VIP Course 50% Off. Once in a Lifetime Offer!",
+      "category": "vip_reviews",
+      "hasPdf": false,
+      "duration": "20:00",
+      "categoryOrder": 9999,
+      "studyOrder": 9999,
+      "studyPhase": "Latest Upload",
+      "curriculumNote": "IELTS VIP Course 50% Off. Once in a Lifetime Offer!"
+    },
+    {
       "id": "pnHf-8nFj8g",
       "title": "Black Friday. 50% Off the IELTS VIP Course",
       "category": "vip_reviews",
