@@ -176,6 +176,17 @@ const VAULT_DATA = {
   ],
   "videos": [
     {
+      "id": "foF81Iprs7k",
+      "title": "Get 50% Off the VIP Course Before It's Too Late.",
+      "category": "vip_reviews",
+      "hasPdf": false,
+      "duration": "20:00",
+      "categoryOrder": 9999,
+      "studyOrder": 9999,
+      "studyPhase": "Latest Upload",
+      "curriculumNote": "Get 50% Off the VIP Course Before It's Too Late."
+    },
+    {
       "id": "mncU7uKgr9g",
       "title": "IELTS VIP Course 50% Off. Once in a Lifetime Offer!",
       "category": "vip_reviews",
