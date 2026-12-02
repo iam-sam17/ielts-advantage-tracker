@@ -176,6 +176,17 @@ const VAULT_DATA = {
   ],
   "videos": [
     {
+      "id": "K4R3dLDnVNE",
+      "title": "Final Day. IELTS VIP Course 50% Off Ends Tonight",
+      "category": "vip_reviews",
+      "hasPdf": false,
+      "duration": "20:00",
+      "categoryOrder": 9999,
+      "studyOrder": 9999,
+      "studyPhase": "Latest Upload",
+      "curriculumNote": "Final Day. IELTS VIP Course 50% Off Ends Tonight"
+    },
+    {
       "id": "8Us8A8TS8-s",
       "title": "Cyber Monday. IELTS VIP Course 50% Off + Free Bonuses",
       "category": "vip_reviews",
