@@ -176,6 +176,17 @@ const VAULT_DATA = {
   ],
   "videos": [
     {
+      "id": "NPpwO3oGHAo",
+      "title": "IELTS Speaking Test Band Score 6.5 With Feedback",
+      "category": "speaking",
+      "hasPdf": false,
+      "duration": "20:00",
+      "categoryOrder": 9999,
+      "studyOrder": 9999,
+      "studyPhase": "Latest Upload",
+      "curriculumNote": "IELTS Speaking Test Band Score 6.5 With Feedback"
+    },
+    {
       "id": "K4R3dLDnVNE",
       "title": "Final Day. IELTS VIP Course 50% Off Ends Tonight",
       "category": "vip_reviews",
