@@ -176,6 +176,17 @@ const VAULT_DATA = {
   ],
   "videos": [
     {
+      "id": "E6WvWYhJD0U",
+      "title": "She Needed Band 7 to Work as a Doctor in Ireland. Lena Scored Band 7.5.",
+      "category": "vip_reviews",
+      "hasPdf": false,
+      "duration": "20:00",
+      "categoryOrder": 9999,
+      "studyOrder": 9999,
+      "studyPhase": "Latest Upload",
+      "curriculumNote": "She Needed Band 7 to Work as a Doctor in Ireland. Lena Scored Band 7.5."
+    },
+    {
       "id": "NPpwO3oGHAo",
       "title": "IELTS Speaking Test Band Score 6.5 With Feedback",
       "category": "speaking",
