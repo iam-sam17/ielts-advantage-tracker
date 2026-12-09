@@ -176,6 +176,17 @@ const VAULT_DATA = {
   ],
   "videos": [
     {
+      "id": "FDYA2LqMZHI",
+      "title": "The Only IELTS Writing Task 1 Course You Need in 2027",
+      "category": "writing_task1",
+      "hasPdf": false,
+      "duration": "0:00",
+      "categoryOrder": 9999,
+      "studyOrder": 9999,
+      "studyPhase": "Latest Upload",
+      "curriculumNote": "The Only IELTS Writing Task 1 Course You Need in 2027"
+    },
+    {
       "id": "E6WvWYhJD0U",
       "title": "She Needed Band 7 to Work as a Doctor in Ireland. Lena Scored Band 7.5.",
       "category": "vip_reviews",
