@@ -176,6 +176,17 @@ const VAULT_DATA = {
   ],
   "videos": [
     {
+      "id": "QEXJug4B6xY",
+      "title": "FREE IELTS Writing Task 1 Course Premieres Friday!",
+      "category": "writing_task1",
+      "hasPdf": false,
+      "duration": "20:00",
+      "categoryOrder": 9999,
+      "studyOrder": 9999,
+      "studyPhase": "Latest Upload",
+      "curriculumNote": "FREE IELTS Writing Task 1 Course Premieres Friday!"
+    },
+    {
       "id": "FDYA2LqMZHI",
       "title": "The Only IELTS Writing Task 1 Course You Need in 2027",
       "category": "writing_task1",
