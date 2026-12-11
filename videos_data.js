@@ -176,6 +176,39 @@ const VAULT_DATA = {
   ],
   "videos": [
     {
+      "id": "CztyMTPtmho",
+      "title": "Why Task 1 Is Hurting Your IELTS Writing Score",
+      "category": "writing_task1",
+      "hasPdf": false,
+      "duration": "20:00",
+      "categoryOrder": 9999,
+      "studyOrder": 9999,
+      "studyPhase": "Latest Upload",
+      "curriculumNote": "Why Task 1 Is Hurting Your IELTS Writing Score"
+    },
+    {
+      "id": "KCdO9e5VTRk",
+      "title": "Learn Band 9 IELTS Vocabulary With a Book | Live Deep Work Session | Common Task 2 Topics",
+      "category": "writing_task2",
+      "hasPdf": false,
+      "duration": "0:00",
+      "categoryOrder": 9999,
+      "studyOrder": 9999,
+      "studyPhase": "Latest Upload",
+      "curriculumNote": "Learn Band 9 IELTS Vocabulary With a Book | Live Deep Work Session | Common Task 2 Topics"
+    },
+    {
+      "id": "r6L56f4IxNw",
+      "title": "Early Access: FREE IELTS Writing Task 1 Course for 2027",
+      "category": "writing_task1",
+      "hasPdf": false,
+      "duration": "20:00",
+      "categoryOrder": 9999,
+      "studyOrder": 9999,
+      "studyPhase": "Latest Upload",
+      "curriculumNote": "Early Access: FREE IELTS Writing Task 1 Course for 2027"
+    },
+    {
       "id": "QEXJug4B6xY",
       "title": "FREE IELTS Writing Task 1 Course Premieres Friday!",
       "category": "writing_task1",
