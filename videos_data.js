@@ -176,6 +176,28 @@ const VAULT_DATA = {
   ],
   "videos": [
     {
+      "id": "FHVSQJl_UPA",
+      "title": "My full Writing Task 1 Academic course, free for a limited time",
+      "category": "writing_task1",
+      "hasPdf": false,
+      "duration": "20:00",
+      "categoryOrder": 9999,
+      "studyOrder": 9999,
+      "studyPhase": "Latest Upload",
+      "curriculumNote": "My full Writing Task 1 Academic course, free for a limited time"
+    },
+    {
+      "id": "8LUhtIQN0LM",
+      "title": "Free IELTS Writing Task 1 course + 44-page workbook",
+      "category": "writing_task1",
+      "hasPdf": false,
+      "duration": "20:00",
+      "categoryOrder": 9999,
+      "studyOrder": 9999,
+      "studyPhase": "Latest Upload",
+      "curriculumNote": "Free IELTS Writing Task 1 course + 44-page workbook"
+    },
+    {
       "id": "CztyMTPtmho",
       "title": "Why Task 1 Is Hurting Your IELTS Writing Score",
       "category": "writing_task1",
