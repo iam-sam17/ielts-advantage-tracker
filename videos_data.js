@@ -176,6 +176,17 @@ const VAULT_DATA = {
   ],
   "videos": [
     {
+      "id": "zhE4MLsJWiU",
+      "title": "Why most students fail IELTS Writing (it's Task 1)",
+      "category": "writing_task1",
+      "hasPdf": false,
+      "duration": "20:00",
+      "categoryOrder": 9999,
+      "studyOrder": 9999,
+      "studyPhase": "Latest Upload",
+      "curriculumNote": "Why most students fail IELTS Writing (it's Task 1)"
+    },
+    {
       "id": "FHVSQJl_UPA",
       "title": "My full Writing Task 1 Academic course, free for a limited time",
       "category": "writing_task1",
