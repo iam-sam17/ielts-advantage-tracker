@@ -176,6 +176,17 @@ const VAULT_DATA = {
   ],
   "videos": [
     {
+      "id": "E-uKfFVeRyU",
+      "title": "Her Whole Teaching Career Was on the Line. Lina Scored Band 8.5 in Listening.",
+      "category": "vip_reviews",
+      "hasPdf": false,
+      "duration": "20:00",
+      "categoryOrder": 9999,
+      "studyOrder": 9999,
+      "studyPhase": "Latest Upload",
+      "curriculumNote": "Her Whole Teaching Career Was on the Line. Lina Scored Band 8.5 in Listening."
+    },
+    {
       "id": "zhE4MLsJWiU",
       "title": "Why most students fail IELTS Writing (it's Task 1)",
       "category": "writing_task1",
