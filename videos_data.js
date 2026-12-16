@@ -176,6 +176,28 @@ const VAULT_DATA = {
   ],
   "videos": [
     {
+      "id": "ri-etk7RHyQ",
+      "title": "Writing Was Her Biggest Worry. Rabia Scored Band 9 in the Other Three.",
+      "category": "vip_reviews",
+      "hasPdf": false,
+      "duration": "20:00",
+      "categoryOrder": 9999,
+      "studyOrder": 9999,
+      "studyPhase": "Latest Upload",
+      "curriculumNote": "Writing Was Her Biggest Worry. Rabia Scored Band 9 in the Other Three."
+    },
+    {
+      "id": "JDyXvzvXrAc",
+      "title": "IELTS Speaking Band 5 vs Band 9. Two Worlds Apart",
+      "category": "speaking",
+      "hasPdf": false,
+      "duration": "20:00",
+      "categoryOrder": 9999,
+      "studyOrder": 9999,
+      "studyPhase": "Latest Upload",
+      "curriculumNote": "IELTS Speaking Band 5 vs Band 9. Two Worlds Apart"
+    },
+    {
       "id": "E-uKfFVeRyU",
       "title": "Her Whole Teaching Career Was on the Line. Lina Scored Band 8.5 in Listening.",
       "category": "vip_reviews",
