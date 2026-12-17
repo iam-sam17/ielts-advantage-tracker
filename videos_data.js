@@ -176,6 +176,17 @@ const VAULT_DATA = {
   ],
   "videos": [
     {
+      "id": "W-1GJKrzqZU",
+      "title": "Band 9 IELTS Answer: Student Example",
+      "category": "general_tips",
+      "hasPdf": false,
+      "duration": "20:00",
+      "categoryOrder": 9999,
+      "studyOrder": 9999,
+      "studyPhase": "Latest Upload",
+      "curriculumNote": "Band 9 IELTS Answer: Student Example"
+    },
+    {
       "id": "XmbzCfGpBYg",
       "title": "Who Would Get A Band 9? Guess!",
       "category": "general_tips",
