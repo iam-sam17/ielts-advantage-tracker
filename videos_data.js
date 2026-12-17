@@ -176,6 +176,17 @@ const VAULT_DATA = {
   ],
   "videos": [
     {
+      "id": "XmbzCfGpBYg",
+      "title": "Who Would Get A Band 9? Guess!",
+      "category": "general_tips",
+      "hasPdf": false,
+      "duration": "20:00",
+      "categoryOrder": 9999,
+      "studyOrder": 9999,
+      "studyPhase": "Latest Upload",
+      "curriculumNote": "Who Would Get A Band 9? Guess!"
+    },
+    {
       "id": "ri-etk7RHyQ",
       "title": "Writing Was Her Biggest Worry. Rabia Scored Band 9 in the Other Three.",
       "category": "vip_reviews",
