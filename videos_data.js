@@ -176,6 +176,17 @@ const VAULT_DATA = {
   ],
   "videos": [
     {
+      "id": "fyUJxml_KQ8",
+      "title": "Band 5-6 vs Band 8-9: Huge Difference!",
+      "category": "general_tips",
+      "hasPdf": false,
+      "duration": "20:00",
+      "categoryOrder": 9999,
+      "studyOrder": 9999,
+      "studyPhase": "Latest Upload",
+      "curriculumNote": "Band 5-6 vs Band 8-9: Huge Difference!"
+    },
+    {
       "id": "pvWr8gAoBDk",
       "title": "IELTS Speaking: Before vs After Improvement",
       "category": "speaking",
