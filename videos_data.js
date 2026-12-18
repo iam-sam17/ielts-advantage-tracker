@@ -176,6 +176,17 @@ const VAULT_DATA = {
   ],
   "videos": [
     {
+      "id": "pvWr8gAoBDk",
+      "title": "IELTS Speaking: Before vs After Improvement",
+      "category": "speaking",
+      "hasPdf": false,
+      "duration": "20:00",
+      "categoryOrder": 9999,
+      "studyOrder": 9999,
+      "studyPhase": "Latest Upload",
+      "curriculumNote": "IELTS Speaking: Before vs After Improvement"
+    },
+    {
       "id": "W-1GJKrzqZU",
       "title": "Band 9 IELTS Answer: Student Example",
       "category": "general_tips",
