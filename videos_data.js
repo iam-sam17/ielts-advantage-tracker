@@ -176,6 +176,17 @@ const VAULT_DATA = {
   ],
   "videos": [
     {
+      "id": "RP47Qx0TFIU",
+      "title": "Repetitive vs Fluent English in IELTS Speaking",
+      "category": "speaking",
+      "hasPdf": false,
+      "duration": "20:00",
+      "categoryOrder": 9999,
+      "studyOrder": 9999,
+      "studyPhase": "Latest Upload",
+      "curriculumNote": "Repetitive vs Fluent English in IELTS Speaking"
+    },
+    {
       "id": "V2lz83N4-tM",
       "title": "Get Band 7+ IELTS: Two Simple Strategies",
       "category": "general_tips",
