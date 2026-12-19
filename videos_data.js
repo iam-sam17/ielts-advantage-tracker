@@ -176,6 +176,17 @@ const VAULT_DATA = {
   ],
   "videos": [
     {
+      "id": "V2lz83N4-tM",
+      "title": "Get Band 7+ IELTS: Two Simple Strategies",
+      "category": "general_tips",
+      "hasPdf": false,
+      "duration": "20:00",
+      "categoryOrder": 9999,
+      "studyOrder": 9999,
+      "studyPhase": "Latest Upload",
+      "curriculumNote": "Get Band 7+ IELTS: Two Simple Strategies"
+    },
+    {
       "id": "fyUJxml_KQ8",
       "title": "Band 5-6 vs Band 8-9: Huge Difference!",
       "category": "general_tips",
