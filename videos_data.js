@@ -176,6 +176,17 @@ const VAULT_DATA = {
   ],
   "videos": [
     {
+      "id": "V434pX7Xh6Q",
+      "title": "Can You Guess Which Student Gets Band 9?",
+      "category": "general_tips",
+      "hasPdf": false,
+      "duration": "20:00",
+      "categoryOrder": 9999,
+      "studyOrder": 9999,
+      "studyPhase": "Latest Upload",
+      "curriculumNote": "Can You Guess Which Student Gets Band 9?"
+    },
+    {
       "id": "23LGx7dQF8I",
       "title": "Easiest Way to Get Band 9 IELTS Speaking",
       "category": "speaking",
