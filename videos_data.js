@@ -176,6 +176,28 @@ const VAULT_DATA = {
   ],
   "videos": [
     {
+      "id": "23LGx7dQF8I",
+      "title": "Easiest Way to Get Band 9 IELTS Speaking",
+      "category": "speaking",
+      "hasPdf": false,
+      "duration": "20:00",
+      "categoryOrder": 9999,
+      "studyOrder": 9999,
+      "studyPhase": "Latest Upload",
+      "curriculumNote": "Easiest Way to Get Band 9 IELTS Speaking"
+    },
+    {
+      "id": "uWrerryREV4",
+      "title": "Her Writing Was a Complete Mess. Daniele Scored Band 9 in Reading for Revalidation.",
+      "category": "vip_reviews",
+      "hasPdf": false,
+      "duration": "20:00",
+      "categoryOrder": 9999,
+      "studyOrder": 9999,
+      "studyPhase": "Latest Upload",
+      "curriculumNote": "Her Writing Was a Complete Mess. Daniele Scored Band 9 in Reading for Revalidation."
+    },
+    {
       "id": "RP47Qx0TFIU",
       "title": "Repetitive vs Fluent English in IELTS Speaking",
       "category": "speaking",
