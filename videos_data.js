@@ -176,6 +176,28 @@ const VAULT_DATA = {
   ],
   "videos": [
     {
+      "id": "ZytqGuKtmK8",
+      "title": "Compare Two Students: Spot the Differences",
+      "category": "general_tips",
+      "hasPdf": false,
+      "duration": "20:00",
+      "categoryOrder": 9999,
+      "studyOrder": 9999,
+      "studyPhase": "Latest Upload",
+      "curriculumNote": "Compare Two Students: Spot the Differences"
+    },
+    {
+      "id": "fqaFyn5eVLU",
+      "title": "Nervous Student Gets Band 8 Anyway",
+      "category": "general_tips",
+      "hasPdf": false,
+      "duration": "20:00",
+      "categoryOrder": 9999,
+      "studyOrder": 9999,
+      "studyPhase": "Latest Upload",
+      "curriculumNote": "Nervous Student Gets Band 8 Anyway"
+    },
+    {
       "id": "V434pX7Xh6Q",
       "title": "Can You Guess Which Student Gets Band 9?",
       "category": "general_tips",
