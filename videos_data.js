@@ -176,6 +176,50 @@ const VAULT_DATA = {
   ],
   "videos": [
     {
+      "id": "Ypv8Uydg8zo",
+      "title": "Why Your IELTS Score Isn't Improving",
+      "category": "general_tips",
+      "hasPdf": false,
+      "duration": "20:00",
+      "categoryOrder": 9999,
+      "studyOrder": 9999,
+      "studyPhase": "Latest Upload",
+      "curriculumNote": "Why Your IELTS Score Isn't Improving"
+    },
+    {
+      "id": "0N3ZeqAcg7k",
+      "title": "Band 8.5 IELTS Speaking Explained",
+      "category": "speaking",
+      "hasPdf": false,
+      "duration": "20:00",
+      "categoryOrder": 9999,
+      "studyOrder": 9999,
+      "studyPhase": "Latest Upload",
+      "curriculumNote": "Band 8.5 IELTS Speaking Explained"
+    },
+    {
+      "id": "Yw_ZCy4E8Mo",
+      "title": "How to Impress IELTS Examiner in Part 1",
+      "category": "speaking",
+      "hasPdf": false,
+      "duration": "0:48",
+      "categoryOrder": 9999,
+      "studyOrder": 9999,
+      "studyPhase": "Latest Upload",
+      "curriculumNote": "How to Impress IELTS Examiner in Part 1"
+    },
+    {
+      "id": "noauVMN1Xt0",
+      "title": "Guess Which Student Gets Band 9!",
+      "category": "general_tips",
+      "hasPdf": false,
+      "duration": "20:00",
+      "categoryOrder": 9999,
+      "studyOrder": 9999,
+      "studyPhase": "Latest Upload",
+      "curriculumNote": "Guess Which Student Gets Band 9!"
+    },
+    {
       "id": "ZytqGuKtmK8",
       "title": "Compare Two Students: Spot the Differences",
       "category": "general_tips",
