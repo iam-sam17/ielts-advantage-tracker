@@ -176,6 +176,28 @@ const VAULT_DATA = {
   ],
   "videos": [
     {
+      "id": "GoKZTscNqeA",
+      "title": "Up a Band and a Half in a Month. How Rofaida Cracked IELTS.",
+      "category": "general_tips",
+      "hasPdf": false,
+      "duration": "20:00",
+      "categoryOrder": 9999,
+      "studyOrder": 9999,
+      "studyPhase": "Latest Upload",
+      "curriculumNote": "Up a Band and a Half in a Month. How Rofaida Cracked IELTS."
+    },
+    {
+      "id": "EA0aH--52EU",
+      "title": "Before and After IELTS Speaking Feedback",
+      "category": "speaking",
+      "hasPdf": false,
+      "duration": "20:00",
+      "categoryOrder": 9999,
+      "studyOrder": 9999,
+      "studyPhase": "Latest Upload",
+      "curriculumNote": "Before and After IELTS Speaking Feedback"
+    },
+    {
       "id": "Ypv8Uydg8zo",
       "title": "Why Your IELTS Score Isn't Improving",
       "category": "general_tips",
