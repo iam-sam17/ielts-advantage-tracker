@@ -176,6 +176,17 @@ const VAULT_DATA = {
   ],
   "videos": [
     {
+      "id": "_IO5CrrQnYw",
+      "title": "Guess Her IELTS Speaking Band Score",
+      "category": "speaking",
+      "hasPdf": false,
+      "duration": "20:00",
+      "categoryOrder": 9999,
+      "studyOrder": 9999,
+      "studyPhase": "Latest Upload",
+      "curriculumNote": "Guess Her IELTS Speaking Band Score"
+    },
+    {
       "id": "GoKZTscNqeA",
       "title": "Up a Band and a Half in a Month. How Rofaida Cracked IELTS.",
       "category": "general_tips",
