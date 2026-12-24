@@ -176,6 +176,17 @@ const VAULT_DATA = {
   ],
   "videos": [
     {
+      "id": "wwd9UdNogEY",
+      "title": "IELTS Speaking: Feedback and Improvement",
+      "category": "speaking",
+      "hasPdf": false,
+      "duration": "20:00",
+      "categoryOrder": 9999,
+      "studyOrder": 9999,
+      "studyPhase": "Latest Upload",
+      "curriculumNote": "IELTS Speaking: Feedback and Improvement"
+    },
+    {
       "id": "_IO5CrrQnYw",
       "title": "Guess Her IELTS Speaking Band Score",
       "category": "speaking",
