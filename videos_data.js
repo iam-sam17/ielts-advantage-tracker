@@ -176,6 +176,28 @@ const VAULT_DATA = {
   ],
   "videos": [
     {
+      "id": "pDmN4c2TfIk",
+      "title": "He Booked IELTS Assuming Fluency Was Enough. Muhammad Scored Band 9 in Listening.",
+      "category": "vip_reviews",
+      "hasPdf": false,
+      "duration": "20:00",
+      "categoryOrder": 9999,
+      "studyOrder": 9999,
+      "studyPhase": "Latest Upload",
+      "curriculumNote": "He Booked IELTS Assuming Fluency Was Enough. Muhammad Scored Band 9 in Listening."
+    },
+    {
+      "id": "grmTJ3rbsmY",
+      "title": "IELTS Speaking: Guess the Higher Score",
+      "category": "speaking",
+      "hasPdf": false,
+      "duration": "20:00",
+      "categoryOrder": 9999,
+      "studyOrder": 9999,
+      "studyPhase": "Latest Upload",
+      "curriculumNote": "IELTS Speaking: Guess the Higher Score"
+    },
+    {
       "id": "wwd9UdNogEY",
       "title": "IELTS Speaking: Feedback and Improvement",
       "category": "speaking",
