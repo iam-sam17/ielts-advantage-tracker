@@ -176,6 +176,28 @@ const VAULT_DATA = {
   ],
   "videos": [
     {
+      "id": "acS5t1zLVSc",
+      "title": "Show 3 Tenses in One IELTS Answer",
+      "category": "general_tips",
+      "hasPdf": false,
+      "duration": "20:00",
+      "categoryOrder": 9999,
+      "studyOrder": 9999,
+      "studyPhase": "Latest Upload",
+      "curriculumNote": "Show 3 Tenses in One IELTS Answer"
+    },
+    {
+      "id": "ZO3bGw12ofA",
+      "title": "Two Students Answer: Who Scores Better?",
+      "category": "general_tips",
+      "hasPdf": false,
+      "duration": "20:00",
+      "categoryOrder": 9999,
+      "studyOrder": 9999,
+      "studyPhase": "Latest Upload",
+      "curriculumNote": "Two Students Answer: Who Scores Better?"
+    },
+    {
       "id": "pDmN4c2TfIk",
       "title": "He Booked IELTS Assuming Fluency Was Enough. Muhammad Scored Band 9 in Listening.",
       "category": "vip_reviews",
