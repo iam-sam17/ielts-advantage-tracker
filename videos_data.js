@@ -176,6 +176,28 @@ const VAULT_DATA = {
   ],
   "videos": [
     {
+      "id": "wt3WHvubsr8",
+      "title": "Why This IELTS Answer Is Excellent",
+      "category": "general_tips",
+      "hasPdf": false,
+      "duration": "20:00",
+      "categoryOrder": 9999,
+      "studyOrder": 9999,
+      "studyPhase": "Latest Upload",
+      "curriculumNote": "Why This IELTS Answer Is Excellent"
+    },
+    {
+      "id": "I-smUE-KHTU",
+      "title": "Who Gave A Better IELTS Speaking Intro?",
+      "category": "speaking",
+      "hasPdf": false,
+      "duration": "20:00",
+      "categoryOrder": 9999,
+      "studyOrder": 9999,
+      "studyPhase": "Latest Upload",
+      "curriculumNote": "Who Gave A Better IELTS Speaking Intro?"
+    },
+    {
       "id": "acS5t1zLVSc",
       "title": "Show 3 Tenses in One IELTS Answer",
       "category": "general_tips",
