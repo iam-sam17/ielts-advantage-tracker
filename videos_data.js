@@ -176,6 +176,39 @@ const VAULT_DATA = {
   ],
   "videos": [
     {
+      "id": "FMbCss4vMlY",
+      "title": "Band 8.5 in Writing, the Skill Most People Fear. How Clement Did It.",
+      "category": "general_tips",
+      "hasPdf": false,
+      "duration": "20:00",
+      "categoryOrder": 9999,
+      "studyOrder": 9999,
+      "studyPhase": "Latest Upload",
+      "curriculumNote": "Band 8.5 in Writing, the Skill Most People Fear. How Clement Did It."
+    },
+    {
+      "id": "FFRDJ55RNFk",
+      "title": "Two Students Compete: Who Scores Higher?",
+      "category": "general_tips",
+      "hasPdf": false,
+      "duration": "20:00",
+      "categoryOrder": 9999,
+      "studyOrder": 9999,
+      "studyPhase": "Latest Upload",
+      "curriculumNote": "Two Students Compete: Who Scores Higher?"
+    },
+    {
+      "id": "buXdTd-C8SA",
+      "title": "Two Strategies to Get Band 7+ IELTS Speaking",
+      "category": "speaking",
+      "hasPdf": false,
+      "duration": "20:00",
+      "categoryOrder": 9999,
+      "studyOrder": 9999,
+      "studyPhase": "Latest Upload",
+      "curriculumNote": "Two Strategies to Get Band 7+ IELTS Speaking"
+    },
+    {
       "id": "wt3WHvubsr8",
       "title": "Why This IELTS Answer Is Excellent",
       "category": "general_tips",
