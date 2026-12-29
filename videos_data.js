@@ -176,6 +176,28 @@ const VAULT_DATA = {
   ],
   "videos": [
     {
+      "id": "8hb03n9lcWs",
+      "title": "Elevate Your IELTS Speaking With This Strategy",
+      "category": "speaking",
+      "hasPdf": false,
+      "duration": "20:00",
+      "categoryOrder": 9999,
+      "studyOrder": 9999,
+      "studyPhase": "Latest Upload",
+      "curriculumNote": "Elevate Your IELTS Speaking With This Strategy"
+    },
+    {
+      "id": "HYKrpwBeWWs",
+      "title": "IELTS Speaking: Not a Lie Detector Test!",
+      "category": "speaking",
+      "hasPdf": false,
+      "duration": "20:00",
+      "categoryOrder": 9999,
+      "studyOrder": 9999,
+      "studyPhase": "Latest Upload",
+      "curriculumNote": "IELTS Speaking: Not a Lie Detector Test!"
+    },
+    {
       "id": "FMbCss4vMlY",
       "title": "Band 8.5 in Writing, the Skill Most People Fear. How Clement Did It.",
       "category": "general_tips",
