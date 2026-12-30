@@ -176,6 +176,39 @@ const VAULT_DATA = {
   ],
   "videos": [
     {
+      "id": "qgHdljab7CA",
+      "title": "Same Question, Different Scores: Who Wins?",
+      "category": "general_tips",
+      "hasPdf": false,
+      "duration": "20:00",
+      "categoryOrder": 9999,
+      "studyOrder": 9999,
+      "studyPhase": "Latest Upload",
+      "curriculumNote": "Same Question, Different Scores: Who Wins?"
+    },
+    {
+      "id": "HyOQk7SI1u8",
+      "title": "Student Demonstrates Word Repetition Trap",
+      "category": "general_tips",
+      "hasPdf": false,
+      "duration": "20:00",
+      "categoryOrder": 9999,
+      "studyOrder": 9999,
+      "studyPhase": "Latest Upload",
+      "curriculumNote": "Student Demonstrates Word Repetition Trap"
+    },
+    {
+      "id": "DXk2wASrv7c",
+      "title": "What Separates Band 6 from Band 9?",
+      "category": "general_tips",
+      "hasPdf": false,
+      "duration": "20:00",
+      "categoryOrder": 9999,
+      "studyOrder": 9999,
+      "studyPhase": "Latest Upload",
+      "curriculumNote": "What Separates Band 6 from Band 9?"
+    },
+    {
       "id": "8hb03n9lcWs",
       "title": "Elevate Your IELTS Speaking With This Strategy",
       "category": "speaking",
