@@ -176,6 +176,28 @@ const VAULT_DATA = {
   ],
   "videos": [
     {
+      "id": "FbIXixPmYEk",
+      "title": "Excellent English, but She Scored a 5. How Harshdeep Turned It Into Band 9 Reading.",
+      "category": "reading",
+      "hasPdf": false,
+      "duration": "20:00",
+      "categoryOrder": 9999,
+      "studyOrder": 9999,
+      "studyPhase": "Latest Upload",
+      "curriculumNote": "Excellent English, but She Scored a 5. How Harshdeep Turned It Into Band 9 Reading."
+    },
+    {
+      "id": "7hrZi9XORXw",
+      "title": "IELTS Speaking: Student Feedback Session",
+      "category": "speaking",
+      "hasPdf": false,
+      "duration": "20:00",
+      "categoryOrder": 9999,
+      "studyOrder": 9999,
+      "studyPhase": "Latest Upload",
+      "curriculumNote": "IELTS Speaking: Student Feedback Session"
+    },
+    {
       "id": "qgHdljab7CA",
       "title": "Same Question, Different Scores: Who Wins?",
       "category": "general_tips",
