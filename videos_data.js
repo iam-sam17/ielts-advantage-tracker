@@ -176,6 +176,28 @@ const VAULT_DATA = {
   ],
   "videos": [
     {
+      "id": "ZquDFNsn0u0",
+      "title": "Improve IELTS Answers with Personal Stories",
+      "category": "general_tips",
+      "hasPdf": false,
+      "duration": "20:00",
+      "categoryOrder": 9999,
+      "studyOrder": 9999,
+      "studyPhase": "Latest Upload",
+      "curriculumNote": "Improve IELTS Answers with Personal Stories"
+    },
+    {
+      "id": "FDvTtQZM5tE",
+      "title": "What Score Would You Give Her?",
+      "category": "general_tips",
+      "hasPdf": false,
+      "duration": "20:00",
+      "categoryOrder": 9999,
+      "studyOrder": 9999,
+      "studyPhase": "Latest Upload",
+      "curriculumNote": "What Score Would You Give Her?"
+    },
+    {
       "id": "FbIXixPmYEk",
       "title": "Excellent English, but She Scored a 5. How Harshdeep Turned It Into Band 9 Reading.",
       "category": "reading",
