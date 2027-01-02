@@ -176,6 +176,28 @@ const VAULT_DATA = {
   ],
   "videos": [
     {
+      "id": "MLTP0zEHiag",
+      "title": "Can You Guess This Student's Score?",
+      "category": "general_tips",
+      "hasPdf": false,
+      "duration": "20:00",
+      "categoryOrder": 9999,
+      "studyOrder": 9999,
+      "studyPhase": "Latest Upload",
+      "curriculumNote": "Can You Guess This Student's Score?"
+    },
+    {
+      "id": "gYADA41qmvU",
+      "title": "Don't Make This Huge IELTS Speaking Mistake!",
+      "category": "speaking",
+      "hasPdf": false,
+      "duration": "20:00",
+      "categoryOrder": 9999,
+      "studyOrder": 9999,
+      "studyPhase": "Latest Upload",
+      "curriculumNote": "Don't Make This Huge IELTS Speaking Mistake!"
+    },
+    {
       "id": "ZquDFNsn0u0",
       "title": "Improve IELTS Answers with Personal Stories",
       "category": "general_tips",
